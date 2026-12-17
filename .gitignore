@@ -1,0 +1,25 @@
+/.venv/
+/data/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Python virtual environments and bytecode
+venv/
+*.pyo
+*.pyd
+
+# Local credentials and per-machine configuration
+.env
+.env.*
+!.env.example
+*.local.json
+
+# Local databases and SQLite sidecar files
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+
+# Local tooling
+.claude/scheduled_tasks.lock
